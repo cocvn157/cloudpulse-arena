@@ -28,3 +28,8 @@ CloudPulse Arena was architected for **JetBrains WebStorm / Rider** + **JetBrain
 - `src/engine/leaderboard.ts` — Seeded benchmarks, `localStorage` persistence, and RFC-4180 CSV exporter.
 - `src/engine/audio.ts` — Synthesized Web Audio SFX manager.
 - `src/components/` — `TopBar`, `LiveHud`, `ArenaCanvas`, and `LeaderboardModal`.
+
+## Links
+- **GitHub Repository:** https://github.com/cocvn157/cloudpulse-arena
+- **Live Kiosk Demo (GitHub Pages):** https://cocvn157.github.io/cloudpulse-arena/
+- **HD Demo Video (Direct CDN):** https://cdn.jsdelivr.net/gh/cocvn157/cloudpulse-arena@4f24dbec6a23b984024a92dd662f16fedecc9613/cloudpulse-arena-demo.mp4

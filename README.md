@@ -38,3 +38,8 @@ npm run typecheck
 npm test
 npm run build
 ```
+
+## Live Links
+- **GitHub Repository:** https://github.com/cocvn157/cloudpulse-arena
+- **Live App (GitHub Pages):** https://cocvn157.github.io/cloudpulse-arena/
+- **HD Demo Video (CDN):** https://cdn.jsdelivr.net/gh/cocvn157/cloudpulse-arena@4f24dbec6a23b984024a92dd662f16fedecc9613/cloudpulse-arena-demo.mp4
